@@ -1,26 +1,24 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portofolio — My Story</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400;600&display=swap"
+    rel="stylesheet" />
 </head>
+
 <body>
 
-  <!-- ===== CURSOR CUSTOM ===== -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-follower" id="cursorFollower"></div>
-
-  <!-- ===== LOADING SCREEN ===== -->
   <div class="loader" id="loader">
     <div class="loader-line"></div>
     <div class="loader-text">Loading Portfolio…</div>
   </div>
 
-  <!-- ===== NAVBAR ===== -->
   <nav class="navbar" id="navbar">
     <div class="nav-logo">
       <span class="nav-logo-text" id="navName">MY PORTFOLIO</span>
@@ -33,97 +31,33 @@
       <li><a href="#contact" class="nav-link">Kontak</a></li>
     </ul>
     <div class="nav-right">
-      <!-- Tombol Admin (hanya ikon kunci kecil) -->
-      <button class="btn-admin-toggle" id="btnAdminToggle" title="Admin Login">
-        <svg id="adminIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-          <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-        </svg>
-      </button>
       <div class="nav-toggle" id="navToggle">
         <span></span><span></span><span></span>
       </div>
     </div>
   </nav>
 
-  <!-- ===== ADMIN LOGIN MODAL ===== -->
-  <div class="modal-overlay" id="adminLoginModal">
-    <div class="modal modal-sm">
-      <button class="modal-close" id="closeAdminModal">✕</button>
-      <div class="admin-modal-header">
-        <div class="admin-lock-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-          </svg>
-        </div>
-        <h3 class="modal-title" id="adminModalTitle">✦ Admin Access</h3>
-        <p class="admin-modal-sub" id="adminModalSub">Masukkan password untuk mengedit portofolio</p>
-      </div>
-      <div class="modal-form">
-        <div class="form-group full password-group">
-          <label>Password</label>
-          <div class="password-input-wrap">
-            <input type="password" id="adminPasswordInput" placeholder="••••••••" autocomplete="current-password" />
-            <button type="button" class="btn-eye" id="btnToggleEye">
-              <svg id="eyeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
-                <circle cx="12" cy="12" r="3"/>
-              </svg>
-            </button>
-          </div>
-          <p class="admin-error" id="adminError"></p>
-        </div>
-        <button class="btn-save" id="btnAdminLogin">Masuk sebagai Admin</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===== ADMIN BADGE (muncul saat login) ===== -->
-  <div class="admin-badge" id="adminBadge" style="display:none;">
-    <span class="admin-badge-dot"></span>
-    <span>Mode Admin Aktif</span>
-    <button class="admin-badge-logout" id="btnAdminLogout" title="Keluar">✕</button>
-  </div>
-
-  <!-- ===== HERO SECTION ===== -->
   <section class="hero" id="hero">
     <div class="hero-bg-pattern"></div>
     <div class="hero-particles" id="heroParticles"></div>
 
     <div class="hero-content">
-      <!-- Profile Photo -->
       <div class="profile-photo-wrapper">
         <div class="profile-ring ring-1"></div>
         <div class="profile-ring ring-2"></div>
         <div class="profile-ring ring-3"></div>
         <div class="profile-photo-container" id="photoContainer">
-          <img src="" alt="Foto Profil" class="profile-photo" id="profilePhoto" style="display:none;" />
-          <div class="photo-placeholder" id="photoPlaceholder">
-            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="40" cy="30" r="18" stroke="#c9a84c" stroke-width="1.5"/>
-              <path d="M8 72c0-17.673 14.327-32 32-32s32 14.327 32 32" stroke="#c9a84c" stroke-width="1.5"/>
-            </svg>
-          </div>
-          <label class="photo-upload-btn" for="photoInput" title="Upload foto profil">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-              <polyline points="17 8 12 3 7 8"/>
-              <line x1="12" y1="3" x2="12" y2="15"/>
-            </svg>
-          </label>
-          <input type="file" id="photoInput" accept="image/*" hidden />
+          <img src="46 2SET C 5SET BW.jpg" alt="Foto Profil" class="profile-photo" id="profilePhoto" />
         </div>
       </div>
 
-      <!-- Hero Text -->
       <div class="hero-text">
         <p class="hero-greeting" id="heroGreeting">— Selamat Datang di Portofolio Saya —</p>
         <h1 class="hero-name" id="heroNameDisplay">NAMA ANDA</h1>
         <p class="hero-title" id="heroTitleDisplay">
           <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
         </p>
-        <p class="hero-quote" id="heroQuoteDisplay">"Perjalanan seribu mil dimulai dengan satu langkah."</p>
+        <p class="hero-quote" id="heroQuoteDisplay">"Kutipan motivasi Anda di sini."</p>
         <div class="hero-cta">
           <a href="#about" class="btn-primary">Kenali Saya</a>
           <a href="#contact" class="btn-secondary">Hubungi Saya</a>
@@ -137,7 +71,6 @@
     </div>
   </section>
 
-  <!-- ===== ABOUT SECTION ===== -->
   <section class="about" id="about">
     <div class="section-header">
       <span class="section-number">01</span>
@@ -150,12 +83,18 @@
         <div class="info-card">
           <h3 class="card-title">Data Diri</h3>
           <div class="info-table" id="infoTable">
-            <div class="info-row"><span class="info-label">Nama Lengkap</span><span class="info-value" id="fullNameDisplay">—</span></div>
-            <div class="info-row"><span class="info-label">Tempat Lahir</span><span class="info-value" id="birthPlaceDisplay">—</span></div>
-            <div class="info-row"><span class="info-label">Tanggal Lahir</span><span class="info-value" id="birthDateDisplay">—</span></div>
-            <div class="info-row"><span class="info-label">Domisili</span><span class="info-value" id="locationDisplay">—</span></div>
-            <div class="info-row"><span class="info-label">Email</span><span class="info-value" id="emailDisplay">—</span></div>
-            <div class="info-row"><span class="info-label">Telepon</span><span class="info-value" id="phoneDisplay">—</span></div>
+            <div class="info-row"><span class="info-label">Nama Lengkap</span><span class="info-value"
+                id="fullNameDisplay">—</span></div>
+            <div class="info-row"><span class="info-label">Tempat Lahir</span><span class="info-value"
+                id="birthPlaceDisplay">—</span></div>
+            <div class="info-row"><span class="info-label">Tanggal Lahir</span><span class="info-value"
+                id="birthDateDisplay">—</span></div>
+            <div class="info-row"><span class="info-label">Domisili</span><span class="info-value"
+                id="locationDisplay">—</span></div>
+            <div class="info-row"><span class="info-label">Email</span><span class="info-value"
+                id="emailDisplay">—</span></div>
+            <div class="info-row"><span class="info-label">Telepon</span><span class="info-value"
+                id="phoneDisplay">—</span></div>
           </div>
         </div>
       </div>
@@ -164,11 +103,10 @@
         <div class="bio-card">
           <h3 class="card-title">Biografi</h3>
           <p class="bio-text" id="bioDisplay">
-            Silakan isi data diri Anda melalui tombol edit di bawah untuk menampilkan biografi Anda di sini.
+            Biografi Anda akan tampil di sini.
           </p>
         </div>
 
-        <!-- Stats -->
         <div class="stats-row">
           <div class="stat-item">
             <span class="stat-number" id="statYears">0</span>
@@ -187,20 +125,8 @@
         </div>
       </div>
     </div>
-
-    <!-- Edit Button -->
-    <div class="edit-center">
-      <button class="btn-edit" id="openEditModal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
-          <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
-        </svg>
-        Edit Data Diri
-      </button>
-    </div>
   </section>
 
-  <!-- ===== SKILLS SECTION ===== -->
   <section class="skills" id="skills">
     <div class="section-header">
       <span class="section-number">02</span>
@@ -209,38 +135,9 @@
     </div>
 
     <div class="skills-container" id="skillsContainer">
-      <!-- Default skills — user can add more via modal -->
-      <div class="skill-card">
-        <div class="skill-icon">✦</div>
-        <h4 class="skill-name">Komunikasi</h4>
-        <div class="skill-bar-wrap"><div class="skill-bar" data-level="85"></div></div>
-        <span class="skill-level">85%</span>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">✦</div>
-        <h4 class="skill-name">Kepemimpinan</h4>
-        <div class="skill-bar-wrap"><div class="skill-bar" data-level="78"></div></div>
-        <span class="skill-level">78%</span>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">✦</div>
-        <h4 class="skill-name">Kreativitas</h4>
-        <div class="skill-bar-wrap"><div class="skill-bar" data-level="90"></div></div>
-        <span class="skill-level">90%</span>
-      </div>
-    </div>
-
-    <div class="edit-center">
-      <button class="btn-edit" id="openSkillModal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
-        </svg>
-        Tambah Keahlian
-      </button>
     </div>
   </section>
 
-  <!-- ===== TIMELINE SECTION ===== -->
   <section class="timeline-section" id="timeline">
     <div class="section-header">
       <span class="section-number">03</span>
@@ -249,44 +146,9 @@
     </div>
 
     <div class="timeline" id="timeline-container">
-      <!-- Default items — user can add more -->
-      <div class="timeline-item" data-side="left">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <span class="timeline-year">2020</span>
-          <h4 class="timeline-event">Memulai Perjalanan</h4>
-          <p class="timeline-desc">Langkah pertama menuju impian besar. Setiap perjalanan dimulai dari satu titik keberanian.</p>
-        </div>
-      </div>
-      <div class="timeline-item" data-side="right">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <span class="timeline-year">2022</span>
-          <h4 class="timeline-event">Pencapaian Pertama</h4>
-          <p class="timeline-desc">Meraih pencapaian penting yang menjadi tonggak perjalanan karir dan kehidupan.</p>
-        </div>
-      </div>
-      <div class="timeline-item" data-side="left">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <span class="timeline-year">2024</span>
-          <h4 class="timeline-event">Berkembang Lebih Jauh</h4>
-          <p class="timeline-desc">Terus belajar, berkarya, dan memberikan dampak nyata bagi lingkungan sekitar.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="edit-center">
-      <button class="btn-edit" id="openTimelineModal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
-        </svg>
-        Tambah Perjalanan
-      </button>
     </div>
   </section>
 
-  <!-- ===== SOCIAL MEDIA SECTION ===== -->
   <section class="social-section" id="contact">
     <div class="section-header">
       <span class="section-number">04</span>
@@ -297,97 +159,16 @@
     <p class="social-intro">Temukan saya di berbagai platform dan mari berkolaborasi bersama.</p>
 
     <div class="social-grid" id="socialGrid">
-      <!-- Social cards injected by JS -->
-    </div>
-
-    <div class="edit-center">
-      <button class="btn-edit" id="openSocialModal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
-        </svg>
-        Tambah / Edit Sosmed
-      </button>
     </div>
   </section>
 
-  <!-- ===== FOOTER ===== -->
   <footer class="footer">
     <div class="footer-ornament">✦ ✦ ✦</div>
     <p class="footer-text">Dibuat dengan <span class="heart">♥</span> oleh <span id="footerName">Anda</span></p>
     <p class="footer-copy">© <span id="currentYear"></span> — All Rights Reserved</p>
   </footer>
 
-  <!-- ===================================================
-       MODALS
-  =================================================== -->
-
-  <!-- Modal: Edit Data Diri -->
-  <div class="modal-overlay" id="editModal">
-    <div class="modal">
-      <button class="modal-close" id="closeEditModal">✕</button>
-      <h3 class="modal-title">✦ Edit Data Diri</h3>
-      <div class="modal-form">
-        <div class="form-group"><label>Nama Lengkap</label><input type="text" id="inputFullName" placeholder="Nama lengkap Anda" /></div>
-        <div class="form-group"><label>Nama Tampil / Panggilan</label><input type="text" id="inputDisplayName" placeholder="Nama yang tampil di hero" /></div>
-        <div class="form-group"><label>Profesi / Judul</label><input type="text" id="inputTitle" placeholder="Misal: Web Developer | Designer" /></div>
-        <div class="form-group"><label>Tempat Lahir</label><input type="text" id="inputBirthPlace" placeholder="Kota, Provinsi" /></div>
-        <div class="form-group"><label>Tanggal Lahir</label><input type="date" id="inputBirthDate" /></div>
-        <div class="form-group"><label>Domisili</label><input type="text" id="inputLocation" placeholder="Kota tempat tinggal" /></div>
-        <div class="form-group"><label>Email</label><input type="email" id="inputEmail" placeholder="email@example.com" /></div>
-        <div class="form-group"><label>Nomor Telepon</label><input type="tel" id="inputPhone" placeholder="+62 8xx xxxx xxxx" /></div>
-        <div class="form-group full"><label>Kutipan Favorit</label><input type="text" id="inputQuote" placeholder="Kata-kata yang menginspirasi Anda" /></div>
-        <div class="form-group full"><label>Biografi Singkat</label><textarea id="inputBio" rows="4" placeholder="Ceritakan tentang diri Anda…"></textarea></div>
-        <div class="form-row-3">
-          <div class="form-group"><label>Tahun Pengalaman</label><input type="number" id="inputYears" placeholder="0" min="0" /></div>
-          <div class="form-group"><label>Proyek Selesai</label><input type="number" id="inputProjects" placeholder="0" min="0" /></div>
-          <div class="form-group"><label>Penghargaan</label><input type="number" id="inputAwards" placeholder="0" min="0" /></div>
-        </div>
-        <button class="btn-save" id="saveEditData">Simpan Data</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal: Tambah Keahlian -->
-  <div class="modal-overlay" id="skillModal">
-    <div class="modal">
-      <button class="modal-close" id="closeSkillModal">✕</button>
-      <h3 class="modal-title">✦ Tambah Keahlian</h3>
-      <div class="modal-form">
-        <div class="form-group full"><label>Nama Keahlian</label><input type="text" id="inputSkillName" placeholder="Misal: Desain Grafis" /></div>
-        <div class="form-group full">
-          <label>Level Keahlian: <span id="skillLevelLabel">70</span>%</label>
-          <input type="range" id="inputSkillLevel" min="10" max="100" value="70" class="range-input" />
-        </div>
-        <button class="btn-save" id="saveSkill">Tambah Keahlian</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal: Tambah Timeline -->
-  <div class="modal-overlay" id="timelineModal">
-    <div class="modal">
-      <button class="modal-close" id="closeTimelineModal">✕</button>
-      <h3 class="modal-title">✦ Tambah Perjalanan Hidup</h3>
-      <div class="modal-form">
-        <div class="form-group full"><label>Tahun</label><input type="number" id="inputTimelineYear" placeholder="2024" /></div>
-        <div class="form-group full"><label>Judul Peristiwa</label><input type="text" id="inputTimelineEvent" placeholder="Misal: Lulus Sarjana" /></div>
-        <div class="form-group full"><label>Deskripsi</label><textarea id="inputTimelineDesc" rows="3" placeholder="Ceritakan peristiwa ini…"></textarea></div>
-        <button class="btn-save" id="saveTimeline">Simpan</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal: Edit Sosial Media -->
-  <div class="modal-overlay" id="socialModal">
-    <div class="modal modal-wide">
-      <button class="modal-close" id="closeSocialModal">✕</button>
-      <h3 class="modal-title">✦ Edit Sosial Media</h3>
-      <div class="modal-form" id="socialFormFields">
-        <!-- Fields injected by JS -->
-      </div>
-    </div>
-  </div>
-
   <script src="script.js"></script>
 </body>
+
 </html>
