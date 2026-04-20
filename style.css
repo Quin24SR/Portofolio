@@ -902,8 +902,118 @@ section {
 }
 
 /* =========================================
-   RESPONSIVE — MOBILE
+   ADMIN UI
    ========================================= */
+
+/* Navbar right group */
+.nav-right {
+  display: flex; align-items: center; gap: 16px;
+}
+
+/* Admin lock button in navbar */
+.btn-admin-toggle {
+  background: none; border: 1px solid var(--border);
+  border-radius: var(--radius);
+  width: 36px; height: 36px;
+  display: flex; align-items: center; justify-content: center;
+  transition: var(--transition);
+  padding: 0;
+  flex-shrink: 0;
+}
+.btn-admin-toggle svg { width: 15px; color: var(--gold-dim); transition: color var(--transition); }
+.btn-admin-toggle:hover { border-color: var(--gold); background: var(--gold-glow); }
+.btn-admin-toggle:hover svg { color: var(--gold); }
+.btn-admin-toggle.is-admin { border-color: var(--gold); background: var(--gold-glow); }
+.btn-admin-toggle.is-admin svg { color: var(--gold); }
+
+/* Admin small modal */
+.modal-sm { max-width: 420px; }
+
+/* Admin modal header */
+.admin-modal-header {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 10px; margin-bottom: 32px; text-align: center;
+}
+.admin-lock-icon {
+  width: 54px; height: 54px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 6px;
+}
+.admin-lock-icon svg { width: 22px; color: var(--gold); }
+.admin-modal-sub {
+  font-size: 0.78rem;
+  color: var(--white-dim);
+  letter-spacing: 0.06em;
+  margin-top: -4px;
+}
+
+/* Password input with eye toggle */
+.password-group { position: relative; }
+.password-input-wrap { position: relative; }
+.password-input-wrap input { width: 100%; padding-right: 44px; }
+.btn-eye {
+  position: absolute; right: 12px; top: 50%;
+  transform: translateY(-50%);
+  background: none; border: none;
+  color: var(--gold-dim);
+  transition: color var(--transition);
+  padding: 4px;
+}
+.btn-eye svg { width: 16px; display: block; }
+.btn-eye:hover { color: var(--gold); }
+
+/* Error message */
+.admin-error {
+  font-size: 0.7rem;
+  color: #e05555;
+  letter-spacing: 0.08em;
+  min-height: 1rem;
+  margin-top: 6px;
+}
+
+/* Admin floating badge */
+.admin-badge {
+  position: fixed; bottom: 24px; right: 24px; z-index: 800;
+  display: flex; align-items: center; gap: 10px;
+  background: var(--black-soft);
+  border: 1px solid var(--gold);
+  border-radius: 100px;
+  padding: 8px 16px;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  box-shadow: 0 4px 24px rgba(201,168,76,0.2);
+  animation: fadeInUp 0.4s ease both;
+}
+.admin-badge-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  animation: badgePulse 1.6s ease-in-out infinite;
+}
+@keyframes badgePulse {
+  0%,100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.6); }
+  50%      { box-shadow: 0 0 0 6px rgba(201,168,76,0); }
+}
+.admin-badge-logout {
+  background: none; border: none;
+  color: var(--gold-dim); font-size: 0.75rem;
+  padding: 0 2px; margin-left: 4px;
+  transition: color var(--transition);
+}
+.admin-badge-logout:hover { color: var(--gold); }
+
+/* Edit buttons — hidden by default, shown only in admin mode */
+.edit-center { display: none; justify-content: center; margin-top: 48px; }
+.edit-center.admin-visible { display: flex; }
+
+/* Photo upload label hidden for non-admin */
+.photo-upload-btn { display: none; }
+.admin-mode .photo-upload-btn { display: flex; }
+
 @media (max-width: 900px) {
   .navbar { padding: 0 24px; }
   .nav-links { display: none; }
